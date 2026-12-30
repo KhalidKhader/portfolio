@@ -52,7 +52,7 @@ export const experience = [
     ],
   },
   {
-    when: 'Dec 2024 – Apr 2025', role: 'AI Team Leader (contract)',
+    when: 'Dec 2024 – May 2025', role: 'AI Team Leader (contract)',
     tags: ['Leadership'], org: 'MENA DEVS', place: 'Jordan',
     points: [
       'Led a team of 25 AI engineers on LLM training and integration for enterprise clients across the MENA region.',
@@ -139,8 +139,8 @@ export const community = {
     ['Nov 2022 – May 2024', 'Full-stack teaching assistant, AXSOS Academy: MERN, Python and Java Spring Boot.'],
   ],
   Mentoring: [
-    ['Sep 2023 – Sep 2026', 'Professional mentor, TAP (Netherlands). AI sessions and mentoring.'],
-    ['Dec 2024 – Apr 2025', 'One-on-one coaching for junior developers at MENA DEVS.'],
+    ['Sep 2023 – Present', 'Professional mentor, TAP (Netherlands). AI sessions and mentoring.'],
+    ['Dec 2024 – May 2025', 'One-on-one coaching for junior developers at MENA DEVS.'],
   ],
   Consulting: [
     ['Mar 2023 – Oct 2026', 'Volunteer AI and software consultant, Birzeit University.'],
