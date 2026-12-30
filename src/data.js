@@ -160,7 +160,7 @@ export const skills = [
 ];
 
 export const education = [
-  ['Nov 2022 – Jul 2025', 'MSc in Computer Engineering (AI focus)', 'Birzeit University. Machine learning, deep learning and computer vision. Thesis topic: brain tumor classification with CNNs.'],
+  ['Nov 2022 – Jul 2025', 'MSc in Computer Engineering (AI focus)', 'Birzeit University. Machine learning, deep learning and computer vision. Seminar path: adapting large language models for Arabic, published in IEEE Access (2025).'],
   ['Sep 2018 – Sep 2022', 'BSc in Computer Systems Engineering', 'Arab American University. Completed in four years instead of five, grade Very Good.'],
 ];
 
